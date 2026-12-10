@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canary Wharf, from 30 kilometres up</title>
+<meta name="description" content="An independent scroll-through guide to Canary Wharf: drop through the clouds, past the towers of HSBC, Citi, KPMG, J.P. Morgan, Barclays, State Street, EY and Revolut, then explore the roof garden, the rink, the parks and the quay.">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" imagesrcset="assets/layers/s1-scene-1920.webp 1920w, assets/layers/s1-scene-3840.webp 3840w" imagesizes="calc(max(100vw, 177.78dvh) * 1.1)">
+<meta name="theme-color" content="#0b1622">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" id="skip-link" href="#visit">Skip to plan your visit</a>
+<div id="stage-loader" aria-hidden="true"><span>Canary Wharf</span></div>
+
+<header class="corner" id="corner">
+  <a class="wordmark" href="#top" id="to-top">Canary Wharf</a>
+  <nav class="actions" aria-label="Visit">
+    <button type="button" class="btn btn-solid" data-open="dlg-visit">Plan a visit</button>
+    <button type="button" class="btn btn-line" data-open="dlg-getting">Getting here</button>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="rail" id="rail" aria-hidden="true"><span class="rail-fill" id="rail-fill"></span></div>
+  <div class="altimeter" id="altimeter" aria-hidden="true">
+    <p class="alt-reading" data-qa-text><span class="alt-value" id="alt-value">30,000</span> <span class="alt-unit">m</span></p>
+    <p class="alt-place" id="alt-place" data-qa-text>Above the Thames Estuary</p>
+  </div>
+  <div class="stage" id="stage">
+    <div class="frame" id="frame"></div>
+  </div>
+
+  <div class="copy-layer" id="copy-layer">
+    <section class="beat pos-tc ink" id="river-bend" data-scene="1">
+      <h2>A river bend that rebuilt London</h2>
+      <p>The West India Docks shut in 1980. Eleven years later the first tower opened on the Isle of Dogs, and this loop of the Thames became London's second financial district.</p>
+    </section>
+
+    <section class="beat pos-tl ink" id="one-canada-square" data-scene="2">
+      <h2>235 metres of steel, since 1991</h2>
+      <p>One Canada Square, designed by César Pelli, was the tallest building in the UK for almost twenty years. Its pyramid roof is still the marker you spot from Greenwich Park.</p>
+      <p class="addr sr-only">One Canada Square</p>
+    </section>
+
+    <section class="beat pos-l ink" id="hsbc" data-scene="3">
+      <h2>HSBC's home for two decades</h2>
+      <p>HSBC moved its global headquarters into the 200 metre tower at 8 Canada Square in 2002. The bank is heading for a new base near St Paul's in 2027, and the tower is being reimagined.</p>
+      <p class="addr sr-only">8 Canada Square</p>
+    </section>
+
+    <section class="beat pos-tc narrow ink" id="citi-kpmg" data-scene="4">
+      <h2>Citi and KPMG share the square</h2>
+      <p>Citi runs its European headquarters from 25 Canada Square. KPMG's UK head office is next door at 15 Canada Square, and PwC has signed for space on the square too.</p>
+      <p class="addr sr-only">25 and 15 Canada Square</p>
+    </section>
+
+    <section class="beat pos-tl ink" id="jp-morgan" data-scene="5">
+      <h2>J.P. Morgan's London trading floors</h2>
+      <p>J.P. Morgan bought 25 Bank Street in 2010 and fills it with its European trading and operations teams, right on the edge of South Dock.</p>
+      <p class="addr sr-only">25 Bank Street</p>
+    </section>
+
+    <section class="beat pos-tc ink" id="barclays-state-street-ey" data-scene="6">
+      <h2>Barclays, State Street and EY next door</h2>
+      <p>Three firms share one plaza. Barclays runs the group from 1 Churchill Place, State Street's UK base is at number 20, and EY works out of number 25.</p>
+    </section>
+
+    <section class="beat pos-tl drop ink" id="revolut" data-scene="7">
+      <h2>The fintech that moved in</h2>
+      <p>Revolut chose YY London for its global headquarters, a refurbished tower on South Colonnade, and signed a ten-year lease there in 2024.</p>
+      <p class="addr sr-only">YY London, 30 South Colonnade</p>
+    </section>
+
+    <section class="beat pos-ml paper veil m-ink" id="roof-garden" data-scene="8">
+      <h2>A garden on top of a station</h2>
+      <p>Crossrail Place hides a free roof garden under a timber lattice, right above the Elizabeth line. The planting comes from the places ships sailed to from these docks.</p>
+    </section>
+
+    <section class="beat pos-tr paper veil" id="ice-rink" data-scene="9">
+      <h2>Skate under the towers this winter</h2>
+      <p>Each winter a rink opens in Canada Square Park, strung with lights and ringed by the towers. Book a slot online and bring gloves.</p>
+    </section>
+
+    <section class="beat pos-tr ink veil-light" id="jubilee-park" data-scene="10">
+      <h2>Lunch on the lawn, the Tube underneath</h2>
+      <p>Jubilee Park is planted on the roof of the Jubilee line station: lawns, water rills and Norman Foster's glass canopy where the escalators come up.</p>
+    </section>
+
+    <section class="beat pos-tl ink" id="wood-wharf" data-scene="11">
+      <h2>The newest neighbourhood sits on the dock</h2>
+      <p>Wood Wharf adds homes, cafes and pontoons along the water, so the evenings here feel like a neighbourhood rather than an office estate.</p>
+    </section>
+
+    <section class="beat pos-tl paper finale veil" id="visit" data-scene="12">
+      <h2 id="visit-heading" tabindex="-1">Stay for the evening on the quay</h2>
+      <p>The Georgian warehouses on West India Quay hold restaurants and the Museum of London Docklands, which is free to visit. The DLR stops right outside.</p>
+      <div class="finale-actions">
+        <button type="button" class="btn btn-solid btn-lg" data-open="dlg-visit">Plan a visit</button>
+        <button type="button" class="btn btn-line btn-lg" data-open="dlg-getting">Getting here</button>
+      </div>
+      <p class="fine">An independent visual guide, not affiliated with Canary Wharf Group or any company named. Images are AI-generated illustrations.</p>
+    </section>
+  </div>
+
+  <div class="spacer" id="spacer"></div>
+</main>
+
+<dialog id="dlg-visit" aria-labelledby="dlg-visit-title">
+  <form method="dialog" class="dlg-close-row"><button class="dlg-x" aria-label="Close">Close</button></form>
+  <h2 id="dlg-visit-title">Plan a visit</h2>
+  <p>Most of what you saw on the way down is free and open to anyone. A good loop takes an afternoon.</p>
+  <ul class="plan">
+    <li><strong>Crossrail Place Roof Garden.</strong> Free, above the Elizabeth line station. Go up the escalators from the shopping level.</li>
+    <li><strong>Canada Square Park.</strong> Lawns in summer, the ice rink in winter. Rink slots sell out on weekend evenings, so book ahead.</li>
+    <li><strong>Jubilee Park.</strong> The water rills and lawns over the Jubilee line station. Good for a takeaway lunch.</li>
+    <li><strong>Wood Wharf.</strong> The newer dockside streets east of the estate, with cafes on the water.</li>
+    <li><strong>West India Quay.</strong> Restaurants in the old warehouses and the Museum of London Docklands, free entry.</li>
+  </ul>
+  <p class="dlg-note">Weekdays are busy with office workers at lunch. Weekends are calmer in the parks and livelier on the quay.</p>
+</dialog>
+
+<dialog id="dlg-getting" aria-labelledby="dlg-getting-title">
+  <form method="dialog" class="dlg-close-row"><button class="dlg-x" aria-label="Close">Close</button></form>
+  <h2 id="dlg-getting-title">Getting here</h2>
+  <ul class="plan">
+    <li><strong>Elizabeth line.</strong> Canary Wharf station sits under Crossrail Place, a few stops from Liverpool Street, Farringdon and Bond Street.</li>
+    <li><strong>Jubilee line.</strong> Canary Wharf station comes up under Foster's glass canopies in Jubilee Park.</li>
+    <li><strong>DLR.</strong> Canary Wharf, Heron Quays and West India Quay stations all serve the estate.</li>
+    <li><strong>River bus.</strong> Uber Boat by Thames Clippers stops at Canary Wharf Pier, with connections up and down the Thames.</li>
+    <li><strong>Cycling.</strong> Santander Cycles docking stations are spread around the estate.</li>
+  </ul>
+  <p class="dlg-note">Check live times with TfL before you travel.</p>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
